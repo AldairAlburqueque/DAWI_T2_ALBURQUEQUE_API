@@ -1,0 +1,24 @@
+CREATE DATABASE  BD2_Alburqueque;
+USE BD2_Alburqueque;
+
+select * from productos;
+select * from proveedores;
+
+INSERT INTO proveedores (nombre_proveedor, direccion, apoderado_legal)
+VALUES ('Proveedor A', 'Lima', 'Carlos Pérez');
+
+INSERT INTO proveedores (nombre_proveedor, direccion, apoderado_legal)
+VALUES ('Proveedor B', 'Cusco', 'María Torres');
+
+INSERT INTO proveedores (nombre_proveedor, direccion, apoderado_legal)
+VALUES ('Proveedor C', 'Arequipa', 'Juan Ramírez');
+
+
+INSERT INTO productos (nombre_producto, cantidad, precio_unitario, proveedor_id)
+VALUES ('Laptop Lenovo', 10, 2500.00, 1);
+
+INSERT INTO productos (nombre_producto, cantidad, precio_unitario, proveedor_id)
+VALUES ('Mouse Logitech', 50, 80.00, 2);
+
+INSERT INTO productos (nombre_producto, cantidad, precio_unitario, proveedor_id)
+VALUES ('Monitor Samsung', 20, 900.00, 3);
